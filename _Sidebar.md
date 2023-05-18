@@ -11,4 +11,3 @@
 ### [11 Generación de Jobs con ANSYS](https://github.com/yeisonseverinopucv/testhpcpucv/wiki/11-Generaci%C3%B3n-de-Jobs-con-ANSYS)
 ### [12. Generación de Jobs con GMT](https://github.com/yeisonseverinopucv/testhpcpucv/wiki/12.-Generaci%C3%B3n-de-Jobs-con-GMT)
 ### [13. Generación de Jobs con R Studio](https://github.com/yeisonseverinopucv/testhpcpucv/wiki/13.-Generaci%C3%B3n-de-Jobs-con-R-Studio)
-###  con R Studio]
