@@ -1,5 +1,7 @@
 ### [1. Presentación](https://github.com/yeisonseverinopucv/testhpcpucv/wiki/1.-Presentaci%C3%B3n)
 ### [2. Políticas de Uso HPC](https://github.com/yeisonseverinopucv/testhpcpucv/wiki/2.-Pol%C3%ADticas-de-Uso-HPC)
+## 1 Politicas
+## 2 Acuerdo
 ### [3. Conexión al HPC](https://github.com/yeisonseverinopucv/testhpcpucv/wiki/3.-Conexi%C3%B3n-al-HPC)
 ### [4. Uso de Linux](https://github.com/yeisonseverinopucv/testhpcpucv/wiki/4.-Uso-de-Linux)
 ### [5. Uso de Github](https://github.com/yeisonseverinopucv/testhpcpucv/wiki/5.-Uso-de-Github)
