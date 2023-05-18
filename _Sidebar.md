@@ -1,15 +1,14 @@
 ### [1. Presentación](https://github.com/yeisonseverinopucv/testhpcpucv/wiki/1.-Presentaci%C3%B3n)
-
-### 1. Presentación
-### 2. Políticas de Uso HPC
-### 3. Conexión al HPC
-### 4. Uso de Linux
-### 5. Uso de Github
-### 6. Recursos disponibles
-### 7. Generación de Jobs básica
-### 8. Generación de Jobs avanzados
-### 9. Monitoreo a través de Ganglia
-### 10. Generación de Jobs con MATLAB
-### 11 Generación de Jobs con ANSYS
-### 12. Generación de Jobs con GMT
-### 13. Generación de Jobs con R Studio
+### [2. Políticas de Uso HPC](https://github.com/yeisonseverinopucv/testhpcpucv/wiki/2.-Pol%C3%ADticas-de-Uso-HPC)
+### [3. Conexión al HPC](https://github.com/yeisonseverinopucv/testhpcpucv/wiki/3.-Conexi%C3%B3n-al-HPC)
+### [4. Uso de Linux](https://github.com/yeisonseverinopucv/testhpcpucv/wiki/4.-Uso-de-Linux)
+### [5. Uso de Github](https://github.com/yeisonseverinopucv/testhpcpucv/wiki/5.-Uso-de-Github)
+### [6. Recursos disponibles](https://github.com/yeisonseverinopucv/testhpcpucv/wiki/6.-Recursos-disponibles)
+### [7. Generación de Jobs básica](https://github.com/yeisonseverinopucv/testhpcpucv/wiki/7.-Generaci%C3%B3n-de-Jobs-b%C3%A1sica)
+### [8. Generación de Jobs avanzados](https://github.com/yeisonseverinopucv/testhpcpucv/wiki/8.-Generaci%C3%B3n-de-Jobs-avanzados)
+### [9. Monitoreo a través de Ganglia](https://github.com/yeisonseverinopucv/testhpcpucv/wiki/9.-Monitoreo-a-trav%C3%A9s-de-Ganglia)
+### [10. Generación de Jobs con MATLAB](https://github.com/yeisonseverinopucv/testhpcpucv/wiki/10.-Generaci%C3%B3n-de-Jobs-con-MATLAB)
+### [11 Generación de Jobs con ANSYS](https://github.com/yeisonseverinopucv/testhpcpucv/wiki/11-Generaci%C3%B3n-de-Jobs-con-ANSYS)
+### [12. Generación de Jobs con GMT](https://github.com/yeisonseverinopucv/testhpcpucv/wiki/12.-Generaci%C3%B3n-de-Jobs-con-GMT)
+### [13. Generación de Jobs con R Studio](https://github.com/yeisonseverinopucv/testhpcpucv/wiki/13.-Generaci%C3%B3n-de-Jobs-con-R-Studio)
+###  con R Studio]
